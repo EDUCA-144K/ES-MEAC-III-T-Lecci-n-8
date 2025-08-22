@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lección 8 - El Pacto en el Sinaí | Guía MEAC Interactiva</title>
+  <style>
+    body { font-family: Arial, sans-serif; background-color: #f4f7f9; padding: 20px; position: relative; }
+    h1 { text-align: center; color: #2c3e50; }
+    .versiculo { background-color: #fff; border-left: 5px solid #34495e; padding: 15px; margin-bottom: 20px; font-style: italic; }
+    .boton, .sub-boton, .volver {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      width: 100%;
+      padding: 15px;
+      margin: 10px 0;
+      font-size: 16px;
+      background-color: #3498db;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      text-align: left;
+    }
+    .sub-boton { background-color: #27ae60; }
+    .volver { background-color: #7f8c8d; }
+    .boton:hover, .sub-boton:hover, .volver:hover { opacity: 0.9; }
+    .contenido, .sub-contenido {
+      display: none;
+      padding: 15px;
+      background-color: #ffffff;
+      border: 2px solid #2980b9;
+      border-radius: 8px;
+      margin-bottom: 20px;
+      animation: fadeIn 0.4s ease-in-out;
+    }
+    .color-dot {
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      display: inline-block;
+    }
+    .dot-yellow { background-color: yellow; }
+    .dot-blue { background-color: navy; }
+    .dot-green { background-color: green; }
+    .dot-red { background-color: red; }
+    @keyframes fadeIn { from {opacity: 0;} to {opacity: 1;} }
+    ul { margin-top: 10px; }
+    .marca { position: fixed; bottom: 10px; right: 20px; color: #888; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <h1>Lección 8: El Pacto en el Sinaí - Guía Interactiva MEAC</h1>
+
+  <div class="versiculo">
+    “Ustedes vieron lo que hice a los egipcios, y cómo los tomé sobre alas de águila, y los he traído a mí. Ahora pues, si en verdad escuchan mi voz y guardan mi pacto, ustedes serán mi especial tesoro entre todos los pueblos, porque mía es toda la tierra. Y ustedes serán mi reino de sacerdotes y gente santa”<br>
+    <strong>Éxodo 19:4-6</strong>
+  </div>
+
+  <div id="inicio">
+    <button class="boton" onclick="mostrarSeccion('motiva')"><span class="color-dot dot-yellow"></span> MOTIVA – Mueve el corazón</button>
+    <button class="boton" onclick="mostrarSeccion('explora')"><span class="color-dot dot-blue"></span> EXPLORA – Escudriña la Palabra</button>
+    <button class="boton" onclick="mostrarSeccion('aplica')"><span class="color-dot dot-green"></span> APLICA – Analiza tu caminar con Dios</button>
+    <button class="boton" onclick="mostrarSeccion('crea')"><span class="color-dot dot-red"></span> CREA – Comparte y testifica</button>
+  </div>
+
+  <div id="motiva" class="contenido">
+    <button class="sub-boton" onclick="mostrarDetalle('motiva1')">📍 Pregunta de conexión</button>
+    <button class="sub-boton" onclick="mostrarDetalle('motiva2')">🎲 Actividad visual</button>
+    <button class="volver" onclick="volverInicio()">⬅️ Volver</button>
+  </div>
+
+  <div id="explora" class="contenido">
+    <button class="sub-boton" onclick="mostrarDetalle('explora1')">📖 Textos bíblicos clave</button>
+    <button class="sub-boton" onclick="mostrarDetalle('explora2')">🔍 Análisis grupal</button>
+    <button class="volver" onclick="volverInicio()">⬅️ Volver</button>
+  </div>
+
+  <div id="aplica" class="contenido">
+    <button class="sub-boton" onclick="mostrarDetalle('aplica1')">🧠 Reflexión personal</button>
+    <button class="sub-boton" onclick="mostrarDetalle('aplica2')">✍️ Oración guiada</button>
+    <button class="volver" onclick="volverInicio()">⬅️ Volver</button>
+  </div>
+
+  <div id="crea" class="contenido">
+    <button class="sub-boton" onclick="mostrarDetalle('crea1')">📣 Desafío misionero</button>
+    <button class="sub-boton" onclick="mostrarDetalle('crea2')">🎯 Actividad "Cadena de promesas"</button>
+    <button class="volver" onclick="volverInicio()">⬅️ Volver</button>
+  </div>
+
+  <div id="motiva1" class="sub-contenido">
+    <p><strong>Pregunta:</strong> ¿Qué significa para ti ser parte del "tesoro especial" de Dios?</p>
+  </div>
+  <div id="motiva2" class="sub-contenido">
+    <p><strong>Actividad visual:</strong> Dibuja (mental o físicamente) un águila con alas abiertas llevando a alguien sobre sus alas. ¿Qué representa esta imagen para ti?</p>
+  </div>
+
+  <div id="explora1" class="sub-contenido">
+    <p>
+      Éxodo 19:1-25 – Dios ofrece su pacto y nos prepara<br>
+      Éxodo 20:1-17 – Los Diez Mandamientos<br>
+      Romanos 3:20-24 – Las 10 promesas de amor de Dios<br>
+      Romanos 10:4 – Cristo es el objetivo de la Ley<br>
+      Santiago 1:23-25 – La Ley como espejo: revela, no resuelve<br>
+    </p>
+    <p>Reflexiona cómo la Ley revela a Dios y nos conduce a Cristo.</p>
+  </div>
+
+  <div id="explora2" class="sub-contenido">
+    <ul>
+      <li>¿Cómo entiendes la Ley como expresión del amor de Dios?</li>
+      <li>¿De qué manera señala la Ley a Cristo?</li>
+      <li>¿Qué implica vivir como nación santa hoy?</li>
+    </ul>
+  </div>
+
+  <div id="aplica1" class="sub-contenido">
+    <p><strong>Reflexión:</strong> ¿Qué aspectos de tu vida te invitan a renovar tu pacto con Dios?</p>
+  </div>
+  <div id="aplica2" class="sub-contenido">
+    <p><strong>Oración guiada:</strong> “Señor, quiero vivir como tu especial tesoro. Escríbeme tu Ley en el corazón. Amén.”</p>
+  </div>
+
+  <div id="crea1" class="sub-contenido">
+    <p><strong>Desafío misionero:</strong> Explica a alguien esta semana qué significa que Dios nos llama a ser "reino de sacerdotes y nación santa".</p>
+  </div>
+  <div id="crea2" class="sub-contenido">
+    <p><strong>Cadena de promesas:</strong> En grupo, cada uno comparte una promesa bíblica relacionada con la obediencia o la Ley.</p>
+  </div>
+
+  <div class="marca">Educa144k</div>
+
+  <script>
+    function mostrarSeccion(id) {
+      ocultarTodo();
+      document.getElementById('inicio').style.display = 'none';
+      document.getElementById(id).style.display = 'block';
+    }
+    function mostrarDetalle(id) {
+      document.querySelectorAll('.sub-contenido').forEach(el => el.style.display = 'none');
+      document.getElementById(id).style.display = 'block';
+    }
+    function volverInicio() {
+      ocultarTodo();
+      document.getElementById('inicio').style.display = 'block';
+    }
+    function ocultarTodo() {
+      document.querySelectorAll('.contenido, .sub-contenido').forEach(el => el.style.display = 'none');
+    }
+  </script>
+</body>
+</html>
